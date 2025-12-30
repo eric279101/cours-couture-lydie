@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Carte cadeau cours de couture à domicile – Lodmy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Offrez un moment créatif, utile et chaleureux : un cours de couture à domicile avec Lodmy, à Orléans et alentours. Bon cadeau PDF immédiat après paiement." />
+
+  <style>
+    :root {
+      --bg: #fff7f4;
+      --accent: #e07a5f;
+      --accent-dark: #c25f46;
+      --text: #2f2f2f;
+      --muted: #777777;
+      --card-bg: #ffffff;
+      --border-radius: 14px;
+      --shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+      --font-main: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      font-family: var(--font-main);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 16px 14px 100px; /* Espace pour les boutons sticky */
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .badge-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(224, 122, 95, 0.10);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .badge-top span.icon {
+      font-size: 14px;
+    }
+
+    h1 {
+      font-size: 24px;
+      line-height: 1.25;
+      margin-bottom: 8px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+.hero-photo-illu {
+  width: 100%;
+  height: 70px;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+}
+
+    .subtitle {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    /* ... (tous les styles existants inchangés jusqu'aux boutons) ... */
+
+    .hero-card {
+      background: linear-gradient(145deg, #ffe2d7, #fff7f4);
+      border-radius: 18px;
+      padding: 14px 14px 12px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(255,255,255,0.7), transparent 55%);
+      pointer-events: none;
+    }
+
+    .hero-top-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .hero-tag {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-dark);
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.8);
+    }
+
+    .hero-location {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      color: var(--accent-dark);
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.7);
+    }
+
+    .hero-main {
+      display: flex;
+      gap: 10px;
+    }
+
+    .hero-text {
+      flex: 1.2;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-title {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .hero-sub {
+      font-size: 13px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .hero-pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .hero-pill {
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--accent-dark);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .hero-pill span.icon {
+      font-size: 13px;
+    }
+
+    .hero-photo {
+      flex: 0.9;
+      border-radius: 14px;
+      background: #fff;
+      overflow: hidden;
+      position: relative;
+      min-height: 90px;
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+    }
+
+    .hero-photo-inner {
+      width: 100%;
+      background: linear-gradient(145deg, #fff, #ffe2d7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+      position: relative;
+    }
+
+    .hero-photo-illu {
+      width: 100%;
+      height: 70px;
+      border-radius: 12px;
+      border: 2px dashed rgba(224, 122, 95, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: var(--accent-dark);
+      text-align: center;
+      padding: 4px;
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    .hero-ribbon {
+      position: absolute;
+      bottom: 6px;
+      right: 8px;
+      font-size: 10px;
+      font-weight: 600;
+      background: var(--accent);
+      color: #fff;
+      padding: 3px 7px;
+      border-radius: 999px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    }
+
+    .trust-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 6px 2px 0 2px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .trust-left {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .stars {
+      color: #f4b400;
+      font-size: 11px;
+    }
+
+    .secure {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .secure-icon {
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(0,0,0,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9px;
+      background: #fff;
+    }
+
+    .secure-text {
+      font-size: 11px;
+    }
+
+    .section-card {
+      background: var(--card-bg);
+      border-radius: var(--border-radius);
+      padding: 14px 14px 12px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .section-title span.icon {
+      font-size: 17px;
+    }
+
+    .section-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .highlight-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      font-size: 12px;
+    }
+
+    .highlight-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .highlight-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      background: rgba(224, 122, 95, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: var(--accent);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .highlight-text {
+      flex: 1;
+    }
+
+    .formulae-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 6px;
+    }
+
+    .formula-card {
+      border-radius: 12px;
+      border: 1px solid rgba(0,0,0,0.06);
+      padding: 10px 10px 8px;
+      background: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      position: relative;
+    }
+
+    .formula-card.best {
+      border: 1.5px solid var(--accent);
+      box-shadow: 0 10px 20px rgba(224,122,95,0.14);
+    }
+
+    .formula-left {
+      flex: 1.4;
+    }
+
+    .formula-label {
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+
+    .formula-badge {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-dark);
+      background: rgba(224, 122, 95, 0.12);
+      border-radius: 999px;
+      padding: 2px 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: 3px;
+    }
+
+    .formula-desc {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .formula-right {
+      text-align: right;
+      flex: 0.9;
+    }
+
+    .price-main {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .price-note {
+      font-size: 10px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* NOUVEAU : Barre sticky avec deux boutons côte à côte */
+    .sticky-buttons {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      padding: 12px 14px;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.12);
+      z-index: 100;
+      display: flex;
+      gap: 8px;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .btn-buy {
+      flex: 1;
+      padding: 12px 12px;
+      border: none;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-buy.primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-buy.primary:hover,
+    .btn-buy.primary:active {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-buy.secondary {
+      background: #fff;
+      color: var(--accent);
+      border: 1px solid rgba(224, 122, 95, 0.3);
+    }
+
+    .btn-buy.secondary:hover,
+    .btn-buy.secondary:active {
+      background: rgba(224, 122, 95, 0.08);
+      transform: translateY(-1px);
+    }
+
+    .btn-price {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .btn-label {
+      font-size: 11px;
+      opacity: 0.9;
+    }
+
+    .mini-badge {
+      font-size: 10px;
+      color: var(--muted);
+      margin-top: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-align: center;
+      padding: 8px 14px;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 999px;
+    }
+
+    .mini-badge span.icon {
+      font-size: 13px;
+    }
+
+    .steps {
+      list-style: none;
+      padding: 0;
+      margin: 4px 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12px;
+    }
+
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .step-num {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .step-text {
+      flex: 1;
+    }
+
+    .faq-list {
+      list-style: none;
+      padding: 0;
+      margin: 4px 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .faq-item {
+      border-radius: 10px;
+      background: #faf6f4;
+      padding: 7px 9px;
+    }
+
+    .faq-q {
+      font-weight: 600;
+      margin-bottom: 2px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .faq-q span.icon {
+      font-size: 13px;
+      color: var(--accent-dark);
+    }
+
+    .faq-a {
+      color: var(--muted);
+    }
+
+    .notes {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    @media (max-width: 360px) {
+      .hero-main {
+        flex-direction: column;
+      }
+      .highlight-list {
+        grid-template-columns: 1fr;
+      }
+      .sticky-buttons {
+        flex-direction: column;
+        gap: 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+
+    <header>
+      <div class="badge-top">
+        <span class="icon">🎁</span>
+        <span>Cadeau local autour d'Orléans</span>
+      </div>
+      <h1>Carte cadeau cours de couture à domicile</h1>
+      <p class="subtitle">Offrez un moment créatif, utile et chaleureux, accompagné pas à pas, sans stress d'organisation.</p>
+    </header>
+
+    <section class="hero-card" aria-label="Présentation du cadeau">
+      <!-- hero-card content inchangé -->
+      <div class="hero-top-line">
+        <div class="hero-tag">Cours à domicile</div>
+        <div class="hero-location">
+          <span>📍</span>
+          <span>Orléans, périphérie & communes alentours</span>
+        </div>
+      </div>
+      <div class="hero-main">
+        <div class="hero-text">
+          <div class="hero-title">Un cadeau humain, local et sur-mesure</div>
+          <div class="hero-sub">
+            Une idée cadeau idéale pour une débutante curieuse ou une passionnée qui veut progresser en douceur.
+          </div>
+          <div class="hero-pill-list">
+            <div class="hero-pill">
+              <span class="icon">✨</span>
+              <span>Niveau débutant à avancé</span>
+            </div>
+            <div class="hero-pill">
+              <span class="icon">🧵</span>
+              <span>Projet choisi ensemble</span>
+            </div>
+            <div class="hero-pill">
+              <span class="icon">👩‍🏫</span>
+              <span>Accompagnement pas à pas</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="hero-photo-inner">
+            <img src="https://www.lodmy.com/wp-content/uploads/2025/12/Carte-cadeau-cours-de-couture-LODMY-1536x1090-1.jpg" 
+     alt="Lodmy accompagnant une élève lors d'un cours de couture à domicile" 
+     class="hero-photo-illu">
+
+            <div class="hero-ribbon">Bon cadeau PDF</div>
+          </div>
+        </div>
+      </div>
+      <div class="trust-row">
+        <div class="trust-left">
+          <span class="stars">★★★★★</span>
+          <span>Élèves satisfaites</span>
+        </div>
+        <div class="secure">
+          <div class="secure-icon">🔒</div>
+          <div class="secure-text">Paiement sécurisé CB / PayPal</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- sections inchangées -->
+    <section class="section-card">
+      <div class="section-title">
+        <span class="icon">💌</span>
+        <span>Ce que vous offrez</span>
+      </div>
+      <p class="section-sub">
+        Un moment de couture chaleureux à la maison, sans pression, avec des conseils personnalisés et un projet concret à la clé.
+      </p>
+      <ul class="highlight-list">
+        <li class="highlight-item">
+          <div class="highlight-dot">🧵</div>
+          <div class="highlight-text">1 séance de couture à domicile, adaptée au niveau.</div>
+        </li>
+        <li class="highlight-item">
+          <div class="highlight-dot">🎀</div>
+          <div class="highlight-text">Un projet choisi avec la personne (accessoire, retouche, bases machine…).</div>
+        </li>
+        <li class="highlight-item">
+          <div class="highlight-dot">🤍</div>
+          <div class="highlight-text">Une attention locale, humaine et personnalisée.</div>
+        </li>
+        <li class="highlight-item">
+          <div class="highlight-dot">📩</div>
+          <div class="highlight-text">Bon cadeau PDF envoyé automatiquement après achat.</div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section-card" id="formules">
+      <div class="section-title">
+        <span class="icon">📦</span>
+        <span>Choisissez la formule</span>
+      </div>
+      <div class="formulae-list">
+        <article class="formula-card">
+          <div class="formula-left">
+            <div class="formula-label">Séance découverte – 1h30</div>
+            <div class="formula-desc">
+              Idéale pour une première prise en main de la machine à coudre ou un petit projet simple.
+            </div>
+          </div>
+          <div class="formula-right">
+            <div class="price-main">35 €</div>
+            <div class="price-note">1 personne • à domicile</div>
+          </div>
+        </article>
+        <article class="formula-card best">
+          <div class="formula-left">
+            <div class="formula-badge">
+              <span>⭐</span>
+              <span>Formule la plus offerte</span>
+            </div>
+            <div class="formula-label">Pack progression – 3 séances</div>
+            <div class="formula-desc">
+              Pour progresser vraiment, consolider les bases et oser des projets plus techniques en douceur.
+            </div>
+          </div>
+          <div class="formula-right">
+            <div class="price-main">105 €</div>
+            <div class="price-note">3 × 1h30 • planning flexible</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="mini-badge">
+      <span class="icon">⚡</span>
+      <span>Bon cadeau PDF envoyé tout de suite après le paiement</span>
+    </div>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span class="icon">✅</span>
+        <span>Comment ça se passe ?</span>
+      </div>
+      <p class="section-sub">
+        Le processus est simple, tout est pensé pour que la personne qui reçoit le cadeau n'ait plus qu'à profiter.
+      </p>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-num">1</div>
+          <div class="step-text">
+            Vous choisissez la formule et payez en ligne. Paiement sécurisé CB ou PayPal.
+          </div>
+        </li>
+        <li class="step">
+          <div class="step-num">2</div>
+          <div class="step-text">
+            Vous recevez immédiatement par email un bon cadeau PDF à imprimer ou à transférer.
+          </div>
+        </li>
+        <li class="step">
+          <div class="step-num">3</div>
+          <div class="step-text">
+            La personne me contacte / Lydie (contact@lodmy.com / 06.05.34.31.30) pour réserver son créneau selon ses disponibilités.
+          </div>
+        </li>
+        <li class="step">
+          <div class="step-num">4</div>
+          <div class="step-text">
+            Je me déplace à domicile le jour convenu, avec le matériel nécessaire selon le projet choisi.
+          </div>
+        </li>
+      </ol>
+      <p class="notes">
+        Valable 3 mois à partir de la date d'achat. Zones desservies : Orléans et communes alentours.
+      </p>
+    </section>
+
+    <section class="section-card">
+      <div class="section-title">
+        <span class="icon">❓</span>
+        <span>Questions fréquentes</span>
+      </div>
+      <ul class="faq-list">
+        <li class="faq-item">
+          <div class="faq-q">
+            <span class="icon">🪡</span>
+            <span>Faut-il déjà savoir coudre ?</span>
+          </div>
+          <div class="faq-a">
+            Non. La séance est adaptée au niveau : découverte complète, révision des bases ou perfectionnement sur un point précis.
+          </div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">
+            <span class="icon">🧶</span>
+            <span>Et si la personne n'a pas de machine à coudre ?</span>
+          </div>
+          <div class="faq-a">
+            Ce n'est pas un problème. Indiquez-le lors de la prise de rendez-vous : une solution sera trouvée selon votre situation.
+          </div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">
+            <span class="icon">📍</span>
+            <span>Quelles sont les zones desservies ?</span>
+          </div>
+          <div class="faq-a">
+            <p><strong>J’interviens déjà à :</strong></p>
+      <p>
+        Orléans, Donnery, Chécy, Fleury-les-Aubrais,
+        Saint-Jean-de-Braye, Mardié, Boigny-sur-Bionne, Trainou, Jargeau, St Denis de l'Hotel, Rebrechien, Fay aux Loges, Semoy,
+        Saran, Olivet…
+      </p>
+          </div>
+        </li>
+        <li class="faq-item">
+          <div class="faq-q">
+            <span class="icon">⏳</span>
+            <span>Combien de temps le bon est-il valable ?</span>
+          </div>
+          <div class="faq-a">
+            Le bon cadeau est valable 3 mois après la date d'achat. L'idéal est de réserver dès que possible pour avoir plus de choix de créneaux.
+          </div>
+        </li>
+      </ul>
+    </section>
+
+  </div>
+
+  <!-- NOUVEAUX BOUTONS STICKY -->
+  <div class="sticky-buttons">
+    <a href="https://lodmy.com/checkout/?add-to-cart=11885" class="btn-buy primary">
+      <div class="btn-price">35 €</div>
+      <div class="btn-label">1h30 découverte</div>
+    </a>
+    <a href="https://lodmy.com/checkout/?add-to-cart=XXXXX" class="btn-buy secondary">
+      <div class="btn-price">105 €</div>
+      <div class="btn-label">Pack 3 séances ⭐</div>
+    </a>
+  </div>
+
+</body>
+</html>
